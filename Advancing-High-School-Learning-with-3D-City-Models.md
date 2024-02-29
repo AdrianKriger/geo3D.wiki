@@ -1,5 +1,3 @@
-# Advancing High School Learning with 3D City Models
-
 ## Executive Summary:
 
 ### Overview:
